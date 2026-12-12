@@ -1,0 +1,12 @@
+# Full production ML dependencies matching the project specification:
+# PyTorch Bi-LSTM, Sentence-BERT (all-MiniLM-L6-v2), FAISS IndexFlatIP,
+# PyMuPDF (fitz), spaCy (en_core_web_sm), and Neo4j Bolt driver.
+# Note: ml_engine.py also runs in zero-dependency stdlib mode when these packages are absent.
+numpy>=1.26.0
+torch>=2.4.0
+transformers>=4.45.0
+sentence-transformers>=3.1.0
+faiss-cpu>=1.9.0
+pymupdf>=1.24.0
+spacy>=3.7.0
+neo4j>=5.25.0

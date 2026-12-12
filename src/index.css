@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Instrument Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --surface-canvas: #F3F4F6;
+  --surface-paper: #FFFFFF;
+  --surface-rail: #121826;
+  --ink-primary: #141923;
+  --accent-cobalt: #2346D9;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: var(--ink-primary);
+    background-color: var(--surface-canvas);
+  }
+
+  .font-legal {
+    font-family: var(--font-serif);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes flash-highlight {
+  0% {
+    box-shadow: 0 0 0 2px #2346D9;
+    background-color: #EEF2FF;
+  }
+  100% {
+    box-shadow: 0 0 0 0px transparent;
+    background-color: #FFFFFF;
+  }
+}
+
+.citation-flash {
+  animation: flash-highlight 1.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .citation-flash {
+    animation: none;
+    outline: 2px solid #2346D9;
+  }
+}

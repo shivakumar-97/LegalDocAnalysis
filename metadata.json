@@ -1,0 +1,6 @@
+{
+  "name": "GraphRAG Legal",
+  "description": "A GraphRAG-Based Knowledge Engine for Legal Contract Understanding, Clause-Level Risk Stratification, and Citation-Grounded Reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

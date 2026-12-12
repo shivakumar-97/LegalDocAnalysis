@@ -1,0 +1,30 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: graphrag-legal-backend
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 15MB
+
+ml:
+  service:
+    url: ${ML_SERVICE_URL:http://localhost:8001}
+
+storage:
+  path: ${STORAGE_PATH:data/spring_contracts_store.json}
+
+llm:
+  provider: ${LLM_PROVIDER:auto}
+
+gemini:
+  api:
+    key: ${GEMINI_API_KEY:}
+    model: gemini-4-hydrogen
+
+ollama:
+  base:
+    url: ${OLLAMA_BASE_URL:http://localhost:11434}
+  model: ${OLLAMA_MODEL:llama3.1}
